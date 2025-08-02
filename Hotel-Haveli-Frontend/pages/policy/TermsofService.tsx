@@ -1,0 +1,31 @@
+// pages/terms-of-service.tsx
+import React from 'react';
+
+const TermsOfService: React.FC = () => {
+  return (
+    <div className="container mx-auto mt-[72px]">
+      <h1 className="mb-4 text-3xl font-bold">Terms of Service</h1>
+
+      <p>
+        Welcome to THE HAWELI RESORT! These terms of service outline the rules and regulations for the use of our website located at [your website URL].
+      </p>
+
+      <h2 className="mt-4 mb-2 text-xl font-bold">1. Acceptance of Terms</h2>
+      <p>
+        By accessing this website, we assume you accept these terms of service in full. Do not continue to use THE HAWELI RESORT's website if you do not accept all of the terms and conditions stated on this page.
+      </p>
+
+      <h2 className="mt-4 mb-2 text-xl font-bold">2. Intellectual Property</h2>
+      <p>
+        The content of this website is protected by copyright and other laws, and is the property of THE HAWELI RESORT. All rights are reserved.
+      </p>
+
+      <h2 className="mt-4 mb-2 text-xl font-bold">Contact Information</h2>
+      <p>
+        If you have any questions or concerns regarding these terms of service, please contact us at info@haweli.com.
+      </p>
+    </div>
+  );
+};
+
+export default TermsOfService;
